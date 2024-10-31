@@ -17,4 +17,27 @@ I've attempted the sandbox example in the quickstart guide:
 
 Received the error message: `make: *** No rule to make target 'run'.  Stop.`
 
+Created a venv and pip installed items in requirements.txt. Try again. Same issue.
+
+The python directory readme has a slightly different bash command. Let's try that instead. 
+`$ python3 teller.py --environment development --cert /path/to/cert.pem --cert-key /path/to/key.pem`
+
+Sweet! Now listening in on expected port.
+Okay - lots of troubleshooting. Here's what ended up working:
+
+Set up the frontend - modify index.js by inputting the application id and the environment.
+
+Run `./static.sh` and it'll spin up an http server on port 8000.
+
+Navigate to `localhost:8000` and it'll pop up the demo frontend.
+
+Connected to chase. it worked! Was able to see all of my transactions and stuff. It was cool.
+
+Next steps:
+- Try to connect all accounts through development environment through Teller.
+- Understand the output of the api call to see what all I can do with a teller call
+- Understand what needs to be done with backend and whether it can be written all in python
+- Understand what needs to be done with frontend and what language I should use for it
+- Determine what the frontend/backend architecture is going to look like - Do I need to set up an http server for this?
+
 
